@@ -1,0 +1,13 @@
+{
+  "name": "feedback-coach",
+  "version": "1.0.0",
+  "description": "Feedback Coach: helps givers improve written feedback before it reaches the recipient.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "install-deps": "npm install"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.10"
+  }
+}

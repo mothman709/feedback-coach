@@ -1,0 +1,7 @@
+.feedback-history/
+.feedback-session/
+backup/
+tests/
+node_modules/
+.claude/settings.local.json
+revised-feedback.txt
