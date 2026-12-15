@@ -177,13 +177,13 @@ You can paste your feedback as text, or put it in a Word document in any of thes
 * Type each comment into the document as coloured text, on its own line.
 * Add real Word comments.
 
-The only files it reads are Word (.docx) files. Reading a Word file uses a small script that runs on Node.js. If your computer does not have it, Claude will tell you.
+The only files it reads are Word (.docx) files. Reading a Word file uses a small script that runs on Node.js. If your computer does not have it, Claude will tell you. The first time you use a Word file, Claude Code asks permission to install a small library. Allow it.
 
 ## How a review goes
 
 1. Type `/feedback-coach` in Claude Code. You will see a short welcome.
 2. Share the work, the feedback you wrote, and the employee's name. You can attach a Word file or paste the text.
-3. The coach sends all its comments in one message. Comments are grouped by quality, delivery and credibility. For each one, you see the person's text, your comment, and the coach's suggestion or question. Balance, availability and seeking come after that if they need attention. A short summary closes the message. A long document can take a couple of minutes. When the coach finds nothing to change, it says so and you can send your feedback as it is.
+3. The coach sends all its comments in one message. Comments are grouped by quality, delivery and credibility. For each one, you see the person's text, your comment, and the coach's suggestion or question. Balance, availability and seeking come after that if they need attention. A short summary closes the message. A long document can take about 3 minutes, and the screen shows only "Thinking" until the review appears. When the coach finds nothing to change, it says so and you can send your feedback as it is.
 4. Reply to approve. If you want to change something, name the comment, for example "Comment 2, keep my wording". The coach shows that comment again and asks if anything else needs to change.
 5. When you approve, you get your revised feedback. For pasted text, you get a clean text copy. For a Word file, you can choose a clean text copy or an edited copy of your Word file. Your original file is never changed.
 
