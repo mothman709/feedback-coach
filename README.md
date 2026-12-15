@@ -28,9 +28,11 @@ The coach looks at six things.
 
 ## Quick start
 
-1. Install [Claude Code](https://claude.com/claude-code) and [Node.js](https://nodejs.org) (version 16 or later, LTS is fine).
-2. Download this folder. Open a terminal in it and type `npm install`. You only need to do this once.
-3. Open Claude Code in this folder and type `/feedback-coach`.
+1. Install [Claude Code](https://claude.com/claude-code).
+2. Download this folder and open Claude Code in it.
+3. Type `/feedback-coach` and paste your feedback as text.
+
+To use Word files, you also need [Node.js](https://nodejs.org) (version 16 or later, the LTS download is fine). Install it, then open a terminal in this folder and type `npm install`. You only need to do this once. Pasted text works without it.
 
 A Claude subscription is needed (Pro or higher is recommended for longer sessions). It works on Sonnet or Opus, depending on the model selected in Claude Code. No API keys or other setup are needed.
 
