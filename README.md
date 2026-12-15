@@ -17,22 +17,28 @@ You share the work and the feedback you wrote. The coach reads each of your comm
 
 ## An example
 
-Here is a real review of invented feedback. Dana is made up. Dana wrote a short onboarding update, and the manager left five comments.
+Here is a real review of invented feedback. Alex is made up. Alex wrote a short proposal to redesign a welcome email, and the manager left five comments.
 
-* "Good start."
-* "Where does the 4 weeks come from?"
-* "Twelve survey responses is too small."
-* "Did you even check these numbers?"
-* "I like the buddy system idea."
+* "This is not what I asked for."
+* "Needs more detail."
+* "Why would anyone read this? Did you think about the customer at all?"
+* "Again, the timeline is unrealistic. Everyone else gets this right."
+* "The budget is wrong."
 
-The coach left the two praise comments alone, since they say nothing wrong and the coach never writes praise for you. It flagged three comments and added two lines about offering help. This is the output.
+The coach flagged all five. None says how to fix the problem, two read as aimed at Alex, and there is no praise anywhere. Here is what it said about the fourth comment.
+
+**Your comment:**
+
+> "Again, the timeline is unrealistic. Everyone else gets this right."
+
+"Again" and the comparison with everyone else can read as aimed at Alex rather than at the timeline. There is also no way forward. My read is that you think four weeks of testing, then a rise from 31% to 45% by the end of the quarter, is too much to fit in. I'd replace "Again, the timeline is unrealistic. Everyone else gets this right." with "The timeline is unrealistic. Four weeks of testing plus a rise from 31% to 45% by the end of the quarter looks too tight to me, so please set out what you can realistically deliver and by when."
+
+When the coach cannot tell what the manager meant, it asks instead of guessing. The comments about what was asked for, the missing detail and the budget got a question and only a way forward added.
 
 <details>
 <summary>See the full review</summary>
 
-══════════════════════════════════════════════════════
-**SECTION 1 OF 3 · FEEDBACK QUALITY · 3 comments**
-══════════════════════════════════════════════════════
+#### SECTION 1 OF 4 · FEEDBACK QUALITY · 5 comments
 
 Useful feedback should give someone a clear direction for improvement. To do that, it needs three things:
 
@@ -42,80 +48,117 @@ Useful feedback should give someone a clear direction for improvement. To do tha
 
 **Comment 1** · Quality
 
-**Where:** First sentence
+**Where:** The proposal as a whole
 
-**Dana's text:**
+**Alex's text:**
 
-> "Onboarding time for new hires dropped from 6 weeks to 4 weeks this quarter."
+> "Proposal to redesign the welcome email sent to new customers."
 
 **Your comment:**
 
-> "Where does the 4 weeks come from?"
+> "This is not what I asked for."
 
-Dana may not know whether you doubt the number, want the calculation shown, or want a different measure. My read is that you want to see how the 4 weeks was worked out, so I'd say that directly. I'd add this at the end of your sentence 'Where does the 4 weeks come from?': 'Please show how you worked out the 4 weeks, including where the figure comes from.'
+Alex is left wondering what you did ask for and which part of the proposal drifted from it. I don't have a real read on what the gap is, so I'd only add a way forward. What did you ask for that this proposal doesn't deliver? Once I know, I can tighten the wording. For now, I'd add this at the end of your sentence '...not what I asked for.': "Please rework the proposal to match what I asked for, and come to me if any part of it was unclear."
 
 ──────────────────────────────────────────────────────
 
 **Comment 2** · Quality
 
-**Where:** Third sentence
+**Where:** The proposal as a whole
 
-**Dana's text:**
+**Alex's text:**
 
-> "Survey responses (12 new hires) were positive."
+> "We will shorten the email, add one button to book a setup call, and test two subject lines for four weeks."
 
 **Your comment:**
 
-> "Twelve survey responses is too small."
+> "Needs more detail."
 
-You've told Dana what's wrong, but not what to do about it. Dana could collect more responses, or could keep the twelve and be upfront about the limit. My read is that you want the update to stop leaning on a small sample as if it were strong evidence. I'd add this at the end of your sentence 'Twelve survey responses is too small.': 'Please collect more responses, or say plainly in the update that twelve is a small sample.'
+Alex can't tell which part needs more detail or how much would be enough. Which parts of the plan did you want spelled out? I don't have a real read on that, so I'd only add a way forward. I'd add this at the end of your sentence '...Needs more detail.': "Please expand on the parts of the plan that you think matter most for the result."
 
 ──────────────────────────────────────────────────────
 
 **Comment 3** · Quality, Delivery
 
-**Where:** First sentence
+**Where:** The proposal as a whole
 
-**Dana's text:**
+**Alex's text:**
 
-> "Onboarding time for new hires dropped from 6 weeks to 4 weeks this quarter."
+> "We will shorten the email, add one button to book a setup call, and test two subject lines for four weeks."
 
 **Your comment:**
 
-> "Did you even check these numbers?"
+> "Why would anyone read this? Did you think about the customer at all?"
 
-This one can read as aimed at Dana's care and effort, not at the work, and "even" is where the edge comes from. It also doesn't say which numbers worry you or what you want done. My read is that you want the 6 weeks and 4 weeks checked and backed up. I'd replace 'Did you even check these numbers?' with 'I'd like these numbers checked.' Then I'd add this straight after it: 'Please confirm the 6 weeks and the 4 weeks, and show how each was worked out.'
+The first question tells Alex the email won't get read, but not what to change. The second question can read as aimed at Alex's effort rather than at the work. I'd replace "Did you think about the customer at all?" with "I want to see more of the customer's point of view here." My read is that you feel the proposal never gives customers a reason to open and read the email. On that read, I'd add this at the end of your sentence '...point of view here.': "Tell me what the customer gets from opening this email, and make that clear near the top."
 
-══════════════════════════════════════════════════════
-**SECTION 2 OF 3 · SOURCE AVAILABILITY · 1 finding**
-══════════════════════════════════════════════════════
+──────────────────────────────────────────────────────
+
+**Comment 4** · Quality, Delivery
+
+**Where:** Timeline
+
+**Alex's text:**
+
+> "We will ... test two subject lines for four weeks ... We aim to raise the open rate to 45% by the end of the quarter."
+
+**Your comment:**
+
+> "Again, the timeline is unrealistic. Everyone else gets this right."
+
+"Again" and the comparison with everyone else can read as aimed at Alex rather than at the timeline. There is also no way forward. My read is that you think four weeks of testing, then a rise from 31% to 45% by the end of the quarter, is too much to fit in. I'd replace "Again, the timeline is unrealistic. Everyone else gets this right." with "The timeline is unrealistic. Four weeks of testing plus a rise from 31% to 45% by the end of the quarter looks too tight to me, so please set out what you can realistically deliver and by when."
+
+──────────────────────────────────────────────────────
+
+**Comment 5** · Quality
+
+**Where:** Budget
+
+**Alex's text:**
+
+> "The estimated cost is $4,000."
+
+**Your comment:**
+
+> "The budget is wrong."
+
+Alex can't tell whether $4,000 is too high or too low, or what the right number would be. What made it wrong to you? I don't have a real read on that, so I'd only add a way forward. I'd add this at the end of your sentence '...The budget is wrong.': "Please recheck the $4,000 and send me the figure you land on, with a line on what it covers."
+
+#### SECTION 2 OF 4 · BALANCE · 1 finding
+
+Useful feedback should recognize what someone is doing well alongside what needs improvement. To do that, it needs two things:
+
+1. **Positive feedback:** What the person did well and should keep doing.
+2. **Criticism:** What the person should work on.
+
+Your feedback has no praise and 5 criticisms, so Alex can't tell what to keep doing. Nothing in the proposal gets any recognition, including the plan, the button and the subject line test.
+
+#### SECTION 3 OF 4 · SOURCE AVAILABILITY · 1 finding
 
 Useful feedback should let the person know they can come to you for help or clarification. Right now, your feedback doesn't say that.
 
 Should I add this line: "Happy to talk this through if you want."?
 
-══════════════════════════════════════════════════════
-**SECTION 3 OF 3 · FEEDBACK SEEKING · 1 finding**
-══════════════════════════════════════════════════════
+#### SECTION 4 OF 4 · FEEDBACK SEEKING · 1 finding
 
 Useful feedback should encourage the person to ask questions and come back for more feedback. Right now, your feedback doesn't do that.
 
 Should I add this line: "Let me know if you have any questions."?
 
-══════════════════════════════════════════════════════
-**SUMMARY**
-══════════════════════════════════════════════════════
+#### SUMMARY
 
-* Feedback quality: 3
-* Feedback delivery: 1 (1 shown under quality)
+* Feedback quality: 5
+* Feedback delivery: 2 (2 shown under quality)
 * Source credibility: 0
-* Balance: 0
+* Balance: 1
 * Source availability: 1
 * Feedback seeking: 1
 
 That's everything I found. If it all looks good, tell me and I'll give you your revised feedback as clean text. If anything needs to change, tell me which comment, for example "Comment 2, keep my wording".
 
 </details>
+
+The tool prints a line of ═ marks above and below each section heading, and they are shown here as plain headings.
 
 ## What it checks
 
@@ -169,9 +212,7 @@ Here are both reports, built from six invented reviews. Hana Kim and Omar Said a
 <details>
 <summary>See the Manager Feedback Habits Report</summary>
 
-══════════════════════════════════════════════════════
-Your feedback habits
-══════════════════════════════════════════════════════
+#### Your feedback habits
 
 This is based on the 6 pieces of work you have reviewed so far. You can ask for this report any time.
 
@@ -196,9 +237,7 @@ In most reviews your comments were about what the writing says and does, not abo
 <details>
 <summary>See an Employee Development Report</summary>
 
-══════════════════════════════════════════════════════
-Your feedback to Hana Kim
-══════════════════════════════════════════════════════
+#### Your feedback to Hana Kim
 
 This is based on the 3 pieces of work you have reviewed for Hana Kim so far. You can ask for this report any time.
 
