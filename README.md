@@ -17,28 +17,36 @@ You share the work and the feedback you wrote. The coach reads each of your comm
 
 ## An example
 
-Here is a real review of invented feedback. Alex is made up. Alex wrote a short proposal to redesign a welcome email, and the manager left five comments.
+Here is a real review of invented feedback. Alex is made up. Alex wrote a short proposal to redesign a welcome email, and the manager left comments on it. This is what the coach said about the first one.
 
-* "This is not what I asked for."
-* "Needs more detail."
-* "Why would anyone read this? Did you think about the customer at all?"
-* "Again, the timeline is unrealistic. Everyone else gets this right."
-* "The budget is wrong."
+Useful feedback should give someone a clear direction for improvement. To do that, it needs three things:
 
-The coach flagged all five. None says how to fix the problem, two read as aimed at Alex, and there is no praise anywhere. Here is what it said about the fourth comment.
+1. **Goal:** What should the person be aiming for?
+2. **Gap:** What is missing or falling short in their current work?
+3. **Way forward:** What can they do to close that gap?
+
+**Comment 1** · Quality
+
+**Where:** The proposal as a whole
+
+**Alex's text:**
+
+> "Proposal to redesign the welcome email sent to new customers."
 
 **Your comment:**
 
-> "Again, the timeline is unrealistic. Everyone else gets this right."
+> "This is not what I asked for."
 
-"Again" and the comparison with everyone else can read as aimed at Alex rather than at the timeline. There is also no way forward. My read is that you think four weeks of testing, then a rise from 31% to 45% by the end of the quarter, is too much to fit in. I'd replace "Again, the timeline is unrealistic. Everyone else gets this right." with "The timeline is unrealistic. Four weeks of testing plus a rise from 31% to 45% by the end of the quarter looks too tight to me, so please set out what you can realistically deliver and by when."
+Alex is left wondering what you did ask for and which part of the proposal drifted from it. I don't have a real read on what the gap is, so I'd only add a way forward. What did you ask for that this proposal doesn't deliver? Once I know, I can tighten the wording. For now, I'd add this at the end of your sentence '...not what I asked for.': "Please rework the proposal to match what I asked for, and come to me if any part of it was unclear."
 
-When the coach cannot tell what the manager meant, it asks instead of guessing. The comments about what was asked for, the missing detail and the budget got a question and only a way forward added.
+When the coach cannot tell what the manager meant, it asks instead of guessing, and it only adds a way forward.
+
+The full review follows. One comment was removed to keep it short, so the comment numbers and counts were adjusted by hand. The tool prints a line of ═ marks above and below each section heading, and they are shown here as plain headings.
 
 <details>
 <summary>See the full review</summary>
 
-#### SECTION 1 OF 4 · FEEDBACK QUALITY · 5 comments
+#### SECTION 1 OF 4 · FEEDBACK QUALITY · 4 comments
 
 Useful feedback should give someone a clear direction for improvement. To do that, it needs three things:
 
@@ -94,23 +102,7 @@ The first question tells Alex the email won't get read, but not what to change. 
 
 ──────────────────────────────────────────────────────
 
-**Comment 4** · Quality, Delivery
-
-**Where:** Timeline
-
-**Alex's text:**
-
-> "We will ... test two subject lines for four weeks ... We aim to raise the open rate to 45% by the end of the quarter."
-
-**Your comment:**
-
-> "Again, the timeline is unrealistic. Everyone else gets this right."
-
-"Again" and the comparison with everyone else can read as aimed at Alex rather than at the timeline. There is also no way forward. My read is that you think four weeks of testing, then a rise from 31% to 45% by the end of the quarter, is too much to fit in. I'd replace "Again, the timeline is unrealistic. Everyone else gets this right." with "The timeline is unrealistic. Four weeks of testing plus a rise from 31% to 45% by the end of the quarter looks too tight to me, so please set out what you can realistically deliver and by when."
-
-──────────────────────────────────────────────────────
-
-**Comment 5** · Quality
+**Comment 4** · Quality
 
 **Where:** Budget
 
@@ -131,7 +123,7 @@ Useful feedback should recognize what someone is doing well alongside what needs
 1. **Positive feedback:** What the person did well and should keep doing.
 2. **Criticism:** What the person should work on.
 
-Your feedback has no praise and 5 criticisms, so Alex can't tell what to keep doing. Nothing in the proposal gets any recognition, including the plan, the button and the subject line test.
+Your feedback has no praise and 4 criticisms, so Alex can't tell what to keep doing. Nothing in the proposal gets any recognition, including the plan, the button and the subject line test.
 
 #### SECTION 3 OF 4 · SOURCE AVAILABILITY · 1 finding
 
@@ -147,8 +139,8 @@ Should I add this line: "Let me know if you have any questions."?
 
 #### SUMMARY
 
-* Feedback quality: 5
-* Feedback delivery: 2 (2 shown under quality)
+* Feedback quality: 4
+* Feedback delivery: 1 (1 shown under quality)
 * Source credibility: 0
 * Balance: 1
 * Source availability: 1
@@ -157,8 +149,6 @@ Should I add this line: "Let me know if you have any questions."?
 That's everything I found. If it all looks good, tell me and I'll give you your revised feedback as clean text. If anything needs to change, tell me which comment, for example "Comment 2, keep my wording".
 
 </details>
-
-The tool prints a line of ═ marks above and below each section heading, and they are shown here as plain headings.
 
 ## What it checks
 
