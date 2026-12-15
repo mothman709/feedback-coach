@@ -1,19 +1,121 @@
 # Feedback Coach
 
-A Claude Code command that checks a manager's written feedback before it is sent. It shows what could backfire, says what to change, and keeps your own words.
+A Claude Code command that reviews a manager's written feedback before it is sent. It finds comments that could land badly or leave the employee unsure what to do next, explains why, and suggests changes that keep your own wording.
 
 ## The problem
 
 Feedback is meant to help, but a lot of it does not.
 
 * In a review of 607 results from feedback studies (Kluger and DeNisi, 1996), feedback helped on average, but in over a third of the results it made performance worse. Most of these were controlled studies, not everyday manager feedback.
-* In Gallup surveys, only about 15 in 100 managers strongly agree they are effective at giving feedback, and only 26% of employees strongly agree the feedback they get helps them do better work.
+* In Gallup surveys, only 14.5% of managers [strongly agree they are effective at giving feedback](https://www.gallup.com/workplace/267251/why-employees-fed-feedback.aspx), and only 26% of employees [strongly agree the feedback they get helps them do better work](https://www.gallup.com/workplace/257582/feedback-not-enough.aspx).
 
 Feedback that criticizes the person, leaves out what to do next, or sounds sarcastic is linked to lower motivation and performance. Most managers were never trained in how to avoid it.
 
 ## What Feedback Coach does
 
 You share the work and the feedback you wrote. The coach reads each of your comments and tells you which ones could land badly, why, and what you could add or change. It never rewrites your feedback for you. Your sentences stay as you wrote them, and the coach suggests additions or small replacements that you approve one by one.
+
+## An example
+
+Here is a real review of invented feedback. Dana is made up. Dana wrote a short onboarding update, and the manager left five comments.
+
+* "Good start."
+* "Where does the 4 weeks come from?"
+* "Twelve survey responses is too small."
+* "Did you even check these numbers?"
+* "I like the buddy system idea."
+
+The coach left the two praise comments alone, since they say nothing wrong and the coach never writes praise for you. It flagged three comments and added two lines about offering help. This is the output.
+
+<details>
+<summary>See the full review</summary>
+
+══════════════════════════════════════════════════════
+**SECTION 1 OF 3 · FEEDBACK QUALITY · 3 comments**
+══════════════════════════════════════════════════════
+
+Useful feedback should give someone a clear direction for improvement. To do that, it needs three things:
+
+1. **Goal:** What should the person be aiming for?
+2. **Gap:** What is missing or falling short in their current work?
+3. **Way forward:** What can they do to close that gap?
+
+**Comment 1** · Quality
+
+**Where:** First sentence
+
+**Dana's text:**
+
+> "Onboarding time for new hires dropped from 6 weeks to 4 weeks this quarter."
+
+**Your comment:**
+
+> "Where does the 4 weeks come from?"
+
+Dana may not know whether you doubt the number, want the calculation shown, or want a different measure. My read is that you want to see how the 4 weeks was worked out, so I'd say that directly. I'd add this at the end of your sentence 'Where does the 4 weeks come from?': 'Please show how you worked out the 4 weeks, including where the figure comes from.'
+
+──────────────────────────────────────────────────────
+
+**Comment 2** · Quality
+
+**Where:** Third sentence
+
+**Dana's text:**
+
+> "Survey responses (12 new hires) were positive."
+
+**Your comment:**
+
+> "Twelve survey responses is too small."
+
+You've told Dana what's wrong, but not what to do about it. Dana could collect more responses, or could keep the twelve and be upfront about the limit. My read is that you want the update to stop leaning on a small sample as if it were strong evidence. I'd add this at the end of your sentence 'Twelve survey responses is too small.': 'Please collect more responses, or say plainly in the update that twelve is a small sample.'
+
+──────────────────────────────────────────────────────
+
+**Comment 3** · Quality, Delivery
+
+**Where:** First sentence
+
+**Dana's text:**
+
+> "Onboarding time for new hires dropped from 6 weeks to 4 weeks this quarter."
+
+**Your comment:**
+
+> "Did you even check these numbers?"
+
+This one can read as aimed at Dana's care and effort, not at the work, and "even" is where the edge comes from. It also doesn't say which numbers worry you or what you want done. My read is that you want the 6 weeks and 4 weeks checked and backed up. I'd replace 'Did you even check these numbers?' with 'I'd like these numbers checked.' Then I'd add this straight after it: 'Please confirm the 6 weeks and the 4 weeks, and show how each was worked out.'
+
+══════════════════════════════════════════════════════
+**SECTION 2 OF 3 · SOURCE AVAILABILITY · 1 finding**
+══════════════════════════════════════════════════════
+
+Useful feedback should let the person know they can come to you for help or clarification. Right now, your feedback doesn't say that.
+
+Should I add this line: "Happy to talk this through if you want."?
+
+══════════════════════════════════════════════════════
+**SECTION 3 OF 3 · FEEDBACK SEEKING · 1 finding**
+══════════════════════════════════════════════════════
+
+Useful feedback should encourage the person to ask questions and come back for more feedback. Right now, your feedback doesn't do that.
+
+Should I add this line: "Let me know if you have any questions."?
+
+══════════════════════════════════════════════════════
+**SUMMARY**
+══════════════════════════════════════════════════════
+
+* Feedback quality: 3
+* Feedback delivery: 1 (1 shown under quality)
+* Source credibility: 0
+* Balance: 0
+* Source availability: 1
+* Feedback seeking: 1
+
+That's everything I found. If it all looks good, tell me and I'll give you your revised feedback as clean text. If anything needs to change, tell me which comment, for example "Comment 2, keep my wording".
+
+</details>
 
 ## What it checks
 
@@ -54,11 +156,65 @@ The only files it reads are Word (.docx) files. Reading a Word file uses a small
 
 ## The two reports
 
-**Employee Development Report.** This shows which concerns you keep raising with one person, and where they might need support. It appears on its own after your 5th, 15th, 30th and 50th review of that person, and so on. It also shows how things have changed over time for that person.
+Feedback Coach saves a short note after each review. Over time these notes become two reports that look beyond a single piece of feedback.
 
-**Manager Feedback Habits Report.** This looks across all your reviews. It shows what you tend to care about, your strengths, how you phrase things, and what might help. It never names anyone. It appears on its own after your 10th, 30th, 60th and 100th review in total, and so on. It also shows how your own feedback habits have changed over time.
+**Employee Development Report.** It answers one question for one person. What concerns have I raised with this employee again and again, and how has their work changed over time? It appears on its own after your 5th, 15th, 30th and 50th review of that person, and so on.
+
+**Manager Feedback Habits Report.** It answers one question about you. What patterns show up in my feedback across everyone, and how have my habits changed over time? It shows what you tend to care about, your strengths, how you phrase things, and what might help. It never names anyone. It appears on its own after your 10th, 30th, 60th and 100th review in total, and so on.
 
 Each report reads all of your saved notes from the first to the latest, so it can see change over time. The wait for each report grows as your history grows. A report only appears if there is a real pattern, and a point needs at least two reviews behind it.
+
+Here are both reports, built from six invented reviews. Hana Kim and Omar Said are made up.
+
+<details>
+<summary>See the Manager Feedback Habits Report</summary>
+
+══════════════════════════════════════════════════════
+Your feedback habits
+══════════════════════════════════════════════════════
+
+This is based on the 6 pieces of work you have reviewed so far. You can ask for this report any time.
+
+You keep asking for the reason behind a choice.
+
+You ask why a sample size was picked, why a timeline is that short, who will use the results, or why two sites were used. That is a useful habit, because these are the gaps a reader would also notice. Pairing each one with a line on what kind of reason you would accept would make them quicker to answer.
+
+You care a lot about sources and evidence.
+
+You often point out claims that have no citation, scales that are not named, or conclusions that do not rest on the studies. Your requests for a source or a citation are usually specific, which makes them easy to act on. Naming the kind of source you expect would help even more.
+
+Your way of commenting has changed.
+
+Your earlier comments were mostly short questions and blunt remarks, with little or no praise, and a few were worded in a way that could land on the person. Your more recent comments pair praise with a specific next step, and you offer to talk it through and invite questions. That is a clear step forward, and keeping it up will make the feedback easier to take in.
+
+You mostly keep your comments on the work.
+
+In most reviews your comments were about what the writing says and does, not about the writer. That is a strength worth protecting when you are short on time and the comments get shorter.
+
+</details>
+
+<details>
+<summary>See an Employee Development Report</summary>
+
+══════════════════════════════════════════════════════
+Your feedback to Hana Kim
+══════════════════════════════════════════════════════
+
+This is based on the 3 pieces of work you have reviewed for Hana Kim so far. You can ask for this report any time.
+
+Sources and citations keep going missing.
+
+In the methods, the results and the discussion, claims and measures came without something a reader could check. This is still showing in the latest draft, so it looks like a habit in the writing that needs direct support. A short checklist of where she should cite, such as every claim about other studies and every named scale, could help.
+
+Explanations of why and so what are often left out.
+
+Across the drafts, choices and findings are stated but not explained. Examples are the reason for the sample, what a limit means for how far the findings apply, and how the sleep result connects to the rest. A sentence on the reason, and one on what it means for the reader, is what keeps coming up.
+
+The main point is clear in the later drafts.
+
+The results and discussion each open with a clear main point, and the discussion names its limit and its future research. It is too early to say this is a lasting change, since the methods draft was a different kind of work. It is worth telling her what is working so she keeps doing it.
+
+</details>
 
 You can ask for either report at any time.
 
