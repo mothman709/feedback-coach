@@ -32,8 +32,6 @@ The coach looks at six things.
 2. Download this folder and open Claude Code in it.
 3. Type `/feedback-coach` and paste your feedback as text.
 
-To use Word files, you also need [Node.js](https://nodejs.org) (version 16 or later, the LTS download is fine). Install it, then open a terminal in this folder and type `npm install`. You only need to do this once. Pasted text works without it.
-
 A Claude subscription is needed (Pro or higher is recommended for longer sessions). It works on Sonnet or Opus, depending on the model selected in Claude Code. No API keys or other setup are needed.
 
 ## How to add your comments
@@ -44,7 +42,7 @@ You can paste your feedback as text, or put it in a Word document in any of thes
 * Type each comment into the document as coloured text, on its own line.
 * Add real Word comments.
 
-The only files it reads are Word (.docx) files.
+The only files it reads are Word (.docx) files. Reading a Word file uses a small script that runs on Node.js. If your computer does not have it, Claude will tell you.
 
 ## How a review goes
 
