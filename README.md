@@ -15,24 +15,6 @@ Feedback that criticizes the person, leaves out what to do next, or sounds sarca
 
 You share the work and the feedback you wrote. The coach reads each of your comments and tells you which ones could land badly, why, and what you could add or change. It never rewrites your feedback for you. Your sentences stay as you wrote them, and the coach suggests additions or small replacements that you approve one by one.
 
-## An example
-
-This example is invented and shortened.
-
-> **Comment 1** · Quality
->
-> **Where:** Timeline section
->
-> **Sam's text:**
-> "We will finish the pilot in two weeks."
->
-> **Your comment:**
-> "The timeline doesn't work."
->
-> This leaves Sam knowing something is wrong but not what to change or what a good timeline looks like. I'd add this at the end of your sentence "...doesn't work.": "Please break the two weeks into steps so we can see where the time goes."
-
-The coach adds a way forward and keeps your judgment. It does not invent criticisms or facts for you.
-
 ## What it checks
 
 The coach looks at six things.
