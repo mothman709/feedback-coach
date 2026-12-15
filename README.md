@@ -1,6 +1,37 @@
 # Feedback Coach
 
-Feedback Coach looks over your written feedback before you send it. You share the work and the feedback you wrote, and the coach suggests wording you could add to your comments. Your feedback stays yours. It keeps your words and your judgment, and adds what is missing.
+A Claude Code command that checks a manager's written feedback before it is sent. It shows what could backfire, says what to change, and keeps your own words.
+
+## The problem
+
+Feedback is meant to help, but a lot of it does not.
+
+* In a review of 607 results from feedback studies (Kluger and DeNisi, 1996), feedback helped on average, but in over a third of the results it made performance worse. Most of these were controlled studies, not everyday manager feedback.
+* In Gallup surveys, only about 15 in 100 managers strongly agree they are effective at giving feedback, and only 26% of employees strongly agree the feedback they get helps them do better work.
+
+Feedback that criticizes the person, leaves out what to do next, or sounds sarcastic is linked to lower motivation and performance. Most managers were never trained in how to avoid it.
+
+## What Feedback Coach does
+
+You share the work and the feedback you wrote. The coach reads each of your comments and tells you which ones could land badly, why, and what you could add or change. It never rewrites your feedback for you. Your sentences stay as you wrote them, and the coach suggests additions or small replacements that you approve one by one.
+
+## An example
+
+This example is invented and shortened.
+
+> **Comment 1** · Quality
+>
+> **Where:** Timeline section
+>
+> **Sam's text:**
+> "We will finish the pilot in two weeks."
+>
+> **Your comment:**
+> "The timeline doesn't work."
+>
+> This leaves Sam knowing something is wrong but not what to change or what a good timeline looks like. I'd add this at the end of your sentence "...doesn't work.": "Please break the two weeks into steps so we can see where the time goes."
+
+The coach adds a way forward and keeps your judgment. It does not invent criticisms or facts for you.
 
 ## What it checks
 
@@ -12,6 +43,14 @@ The coach looks at six things.
 * **Balance.** Do you say what went well as well as what needs work?
 * **Source availability.** Does the feedback tell the person they can come to you for help?
 * **Feedback seeking.** Does the feedback invite the person to ask questions?
+
+## Quick start
+
+1. Install [Claude Code](https://claude.com/claude-code) and [Node.js](https://nodejs.org) (version 16 or later, LTS is fine).
+2. Download this folder. Open a terminal in it and type `npm install`. You only need to do this once.
+3. Open Claude Code in this folder and type `/feedback-coach`.
+
+A Claude subscription is needed (Pro or higher is recommended for longer sessions). It works on Sonnet or Opus, depending on the model selected in Claude Code. No API keys or other setup are needed.
 
 ## How to add your comments
 
@@ -37,11 +76,7 @@ The only files it reads are Word (.docx) files.
 
 **Manager Feedback Habits Report.** This looks across all your reviews. It shows what you tend to care about, your strengths, how you phrase things, and what might help. It never names anyone. It appears on its own after your 10th, 30th, 60th and 100th review in total, and so on. It also shows how your own feedback habits have changed over time.
 
-Each report reads all of your saved notes from the first to the latest, so it can see change over time.
-
-The wait for each report grows as your history grows.
-
-A report only appears if there is a real pattern. A point needs at least two reviews behind it.
+Each report reads all of your saved notes from the first to the latest, so it can see change over time. The wait for each report grows as your history grows. A report only appears if there is a real pattern, and a point needs at least two reviews behind it.
 
 You can ask for either report at any time.
 
@@ -58,20 +93,20 @@ To delete them, ask the coach to delete the notes for one person or for everyone
 
 ## Privacy
 
-Your feedback text, and the work you share, are sent to Anthropic through Claude Code. The history files stay on your own computer.
+Your feedback text, and the work you share, are sent to Anthropic through Claude Code. The history files stay on your own computer and are never uploaded by this tool.
 
-## Requirements
+## Built on research
 
-* [Claude Code](https://claude.com/claude-code) installed on your computer.
-* Node.js version 16 or later. You can download it from https://nodejs.org if needed (choose the LTS version).
-* A Claude subscription (Pro or higher recommended for longer sessions).
+* The Feedback Environment Scale (Steelman, Levy and Snell, 2004), which defines the qualities of a good feedback environment, including source credibility, quality, delivery, availability, and feedback seeking.
+* Hattie and Timperley (2007), The Power of Feedback, on what makes feedback effective.
+* Control theory, which treats feedback as information that helps a person close the gap between where they are and where they aim to be.
 
-It works on Sonnet or Opus, depending on the model you have selected in Claude Code.
+This tool is built on that research. Its effect on real feedback outcomes has not been tested yet.
 
-## Installation
+## License
 
-1. Download or copy this folder to your computer.
-2. Open a terminal in this folder and type `npm install`. This adds the small tool the coach uses to read and edit Word files. You only need to do this once.
-3. Open Claude Code and open this folder.
+MIT. See the LICENSE file.
 
-No API keys or other setup are needed.
+## Author
+
+Built by Mohammed Othman (MASc, Industrial and Organizational Psychology, University of Waterloo).
