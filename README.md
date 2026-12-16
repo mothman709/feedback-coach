@@ -1,6 +1,6 @@
 # Feedback Coach
 
-A Claude Code command that reviews a manager's written feedback before it is sent. It finds comments that could land badly or leave the employee unsure what to do next, explains why, and suggests changes that keep your own wording.
+A Claude Code tool designed to help managers give better feedback. It reviews a manager's written feedback before it is sent. It finds comments that could land badly or leave the employee unsure what to do next, explains why, and suggests changes that keep your own wording.
 
 ## The problem
 
@@ -13,7 +13,7 @@ Feedback that criticizes the person, leaves out what to do next, or sounds sarca
 
 ## What Feedback Coach does
 
-You share the work and the feedback you wrote. The coach reads each of your comments and tells you which ones could land badly, why, and what you could add or change. It never rewrites your feedback for you. Your sentences stay as you wrote them, and the coach suggests additions or small replacements that you approve one by one.
+You provide the tool with an employee's work, your written feedback, and the employee's name. The coach reads each of your comments and tells you which ones could land badly, why, and what you could add or change. It never rewrites your feedback for you. Your sentences stay as you wrote them, and the coach suggests additions or small replacements that you approve one by one.
 
 ## An example
 
@@ -164,7 +164,7 @@ The coach looks at six things.
 ## Quick start
 
 1. Install [Claude Code](https://claude.com/claude-code).
-2. Download this folder and open Claude Code in it.
+2. Download this repository. Click the green Code button, choose Download ZIP, then open Claude Code in the downloaded folder.
 3. Type `/feedback-coach` and paste your feedback as text.
 
 A Claude subscription is needed (Pro or higher is recommended for longer sessions). It works on Sonnet or Opus, depending on the model selected in Claude Code. No API keys or other setup are needed.
@@ -189,7 +189,7 @@ The only files it reads are Word (.docx) files. Reading a Word file uses a small
 
 ## The two reports
 
-Feedback Coach saves a short note after each review. Over time these notes become two reports that look beyond a single piece of feedback.
+After each review, the tool saves a short note on your computer under the employee's name, listing the issues raised and how the feedback was given. As these notes build up, the tool uses them to give you two reports that look beyond a single piece of feedback.
 
 **Employee Development Report.** It answers one question for one person. What concerns have I raised with this employee again and again, and how has their work changed over time? It appears on its own after your 5th, 15th, 30th and 50th review of that person, and so on.
 
@@ -263,6 +263,8 @@ To delete them, ask the coach to delete the notes for one person or for everyone
 Your feedback text, and the work you share, are sent to Anthropic through Claude Code. The history files stay on your own computer and are never uploaded by this tool.
 
 ## Built on research
+
+The tool draws on research on the feedback environment, goal setting, and control theory, as well as my own research on manager feedback. The main sources are listed here.
 
 * The Feedback Environment Scale (Steelman, Levy and Snell, 2004), which defines the qualities of a good feedback environment, including source credibility, quality, delivery, availability, and feedback seeking.
 * Hattie and Timperley (2007), The Power of Feedback, on what makes feedback effective.
